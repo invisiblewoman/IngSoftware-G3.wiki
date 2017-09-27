@@ -4,4 +4,3 @@ Integrantes:
                  Ares, Charo - charoares96@gmail.com   
                  Galán, Martín Andrés - 96martingalan@gmail.com  
 
-**Entrevista** _(proximamente link)_
