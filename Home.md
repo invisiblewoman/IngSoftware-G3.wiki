@@ -5,4 +5,4 @@ Integrantes:
                  Galán, Martín Andrés - 96martingalan@gmail.com    
   
 Links de la **entrega 1** : ver **Documentación**
-
+Links de la **entrega 2** : ver **Documentación**
