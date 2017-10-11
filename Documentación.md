@@ -6,3 +6,6 @@ Documentación
   
 **SRS**  
 [SRS](https://drive.google.com/open?id=0B9WMNc8UG_pCdFYtWDBDeEltREU)
+
+**Diagrama UML**
+[Diagrama UML](https://drive.google.com/open?id=0B9WMNc8UG_pCWG9XRUIzY1FpZHM)
