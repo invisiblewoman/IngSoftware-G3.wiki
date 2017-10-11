@@ -4,8 +4,7 @@ Documentación
 
 **Entrevistas**  
 [Entrevista 1](https://drive.google.com/open?id=0B9WMNc8UG_pCTUF1MDA2aXpYaWs)  
-[Entrevista 2](https://drive.google.com/open?id=0B9WMNc8UG_pCMDBMbXI4Y2JXRkU)  
-  
+[Entrevista 2](https://drive.google.com/open?id=0B9WMNc8UG_pCMDBMbXI4Y2JXRkU)    
 **SRS**  
 [SRS](https://drive.google.com/open?id=0B9WMNc8UG_pCdFYtWDBDeEltREU)  
 
@@ -13,6 +12,5 @@ Documentación
 
 **Diagrama UML**  
 [Diagrama UML](https://drive.google.com/open?id=0B9WMNc8UG_pCWG9XRUIzY1FpZHM)  
-
 **Historias de usuario**  
 [Historias de Usuario](https://www.pivotaltracker.com/n/projects/2114655)
