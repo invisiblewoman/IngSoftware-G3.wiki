@@ -15,7 +15,7 @@ Documentación
 **Historias de usuario**  
 [Historias de Usuario](https://www.pivotaltracker.com/n/projects/2114655)
 
-**Entrega 2**
+**Entrega 2**  
 
-**PGP**
-[PGP]https://drive.google.com/file/d/0B6prwr3VcyBKU3F1NmxPMWg3b2s/view?usp=sharing
+**PGP**  
+[PGP](https://drive.google.com/file/d/0B6prwr3VcyBKU3F1NmxPMWg3b2s/view?usp=sharing)
