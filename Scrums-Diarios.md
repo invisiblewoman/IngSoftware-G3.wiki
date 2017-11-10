@@ -23,7 +23,7 @@ Martín:
 Charo:  
 ¿Que hiciste ayer? Hice la corrección de la documentación y el UML  
 ¿En qué voy a trabajar hoy? Trabajaré con la actualización de la wiki e historias en Pivotal Tracker  
-¿Qué problemas impiden	mi progreso? -   
+¿Qué problemas impiden	mi progreso? Ninguno  
 
 
 
