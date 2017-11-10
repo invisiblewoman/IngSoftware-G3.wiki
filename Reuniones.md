@@ -1,3 +1,4 @@
+**Reuniones presenciales con el cliente  **  
 **Reunión 1**. 8/9/2017  
 **_Objetivo:_** Describir las características fundamentales del software a desarrollar
 y obtener información sobre sus funciones específicas.  
