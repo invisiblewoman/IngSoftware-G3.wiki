@@ -17,9 +17,16 @@ Pedro:
 ¿Qué problemas impiden	mi progreso? No se muestran correctamente las preguntas que están en la base de datos
 
 Martín:
-¿Que hiciste ayer? Tuve una gran progreso en las historias de registro, inicio  y cerrado de sesión.  
+¿Que hiciste ayer? Tuve un progreso en las historias de registro, inicio  y cerrado de sesión.  
 ¿En qué voy a trabajar hoy? Mejorar la vista del registro, inicio  y cerrado de sesión.   
 ¿Qué problemas impiden	mi progreso? No funcionaban los botones.  
+  
+Charo:
+¿Que hiciste ayer? Hice la corrección de la documentación y el UML
+¿En qué voy a trabajar hoy? Trabajaré con la actualización de la wiki 
+¿Qué problemas impiden	mi progreso? - 
+
+
 
 ¿Que hiciste ayer?
 ¿En qué voy a trabajar hoy?
