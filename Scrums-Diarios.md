@@ -1,0 +1,27 @@
+_8/11/2017_
+
+Pedro:
+¿Que hiciste ayer? Realice un bosquejo de las vistas de la aplicación
+¿En qué voy a trabajar hoy? Voy a iniciar con la historia Listado de preguntas.
+¿Qué problemas impiden	mi progreso? Ninguno.  
+
+Martín:
+¿Que hiciste ayer? Busque sobre la gema device
+¿En qué voy a trabajar hoy? En aplicar la gema device en la aplicación
+¿Qué problemas impiden	mi progreso? Ninguno.
+
+
+_10/11/2017_
+Pedro: 
+¿Que hiciste ayer?
+¿En qué voy a trabajar hoy?
+¿Qué problemas impiden	mi progreso?
+
+Martín:
+¿Que hiciste ayer? Tuve una gran progreso en las historias de registro, inicio  y cerrado de sesión.  
+¿En qué voy a trabajar hoy? Mejorar la vista del registro, inicio  y cerrado de sesión.   
+¿Qué problemas impiden	mi progreso? No funcionaban los botones.  
+
+¿Que hiciste ayer?
+¿En qué voy a trabajar hoy?
+¿Qué problemas impiden	mi progreso?
