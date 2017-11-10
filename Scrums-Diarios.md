@@ -1,5 +1,4 @@
-_8/11/2017_
-
+**_8/11/2017_**  
 Pedro:
 ¿Que hiciste ayer? Realice un bosquejo de las vistas de la aplicación
 ¿En qué voy a trabajar hoy? Voy a iniciar con la historia Listado de preguntas.
@@ -11,11 +10,11 @@ Martín:
 ¿Qué problemas impiden	mi progreso? Ninguno.
 
 
-_10/11/2017_
+**_10/11/2017_**  
 Pedro: 
-¿Que hiciste ayer?
-¿En qué voy a trabajar hoy?
-¿Qué problemas impiden	mi progreso?
+¿Que hiciste ayer? Trabaje con la historia del Listado de preguntas
+¿En qué voy a trabajar hoy? Trabajaré con la historia Nueva Pregunta
+¿Qué problemas impiden	mi progreso? No se muestran correctamente las preguntas que están en la base de datos
 
 Martín:
 ¿Que hiciste ayer? Tuve una gran progreso en las historias de registro, inicio  y cerrado de sesión.  
