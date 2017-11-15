@@ -1,5 +1,5 @@
 **_8/11/2017_**  
-Pedro:
+Pedro:  
 ¿Que hiciste ayer? Realice un bosquejo de las vistas de la aplicación.  
 ¿En qué voy a trabajar hoy? Voy a iniciar con la historia Listado de preguntas.  
 ¿Qué problemas impiden	mi progreso? Ninguno.  
@@ -14,7 +14,7 @@ Pedro:
 ¿Que hiciste ayer? Trabaje con la historia del Listado de preguntas.  
 ¿En qué voy a trabajar hoy? Trabajaré con la historia Nueva Pregunta.  
 ¿Qué problemas impiden	mi progreso? No se muestran correctamente las preguntas que están en la base de datos.  
-  
+   
 Martín:  
 ¿Que hiciste ayer? Tuve un progreso en las historias de registro, inicio  y cerrado de sesión.  
 ¿En qué voy a trabajar hoy? Mejorar la vista del registro, inicio  y cerrado de sesión.   
@@ -24,10 +24,19 @@ Charo:
 ¿Que hiciste ayer? Hice la corrección de la documentación y el UML  
 ¿En qué voy a trabajar hoy? Trabajaré con la actualización de la wiki e historias en Pivotal Tracker  
 ¿Qué problemas impiden	mi progreso? Ninguno  
-
-
-
-
-¿Que hiciste ayer?  
-¿En qué voy a trabajar hoy?  
-¿Qué problemas impiden	mi progreso?  
+  
+**_14/11/2017_**  
+Pedro:  
+¿Que hiciste ayer? Trabajé en el listado de preguntas  
+¿En qué voy a trabajar hoy? Intentaré terminar la historia de crear respuesta    
+¿Qué problemas impiden	mi progreso? No puedo lograr que el módulo que crea respuesta reciba el id de la pregunta correspondiente    
+  
+Martín:   
+¿Que hiciste ayer? Pude hacer las seeds y mejore las vistas de registro e inicio de sesión  
+¿En qué voy a trabajar hoy? Seguiré mejorando las vistas de registro e inicio de sesión  
+¿Qué problemas impiden	mi progreso?  Ninguno  
+  
+Charo  
+¿Que hiciste ayer?  Investigue sobre Heroku para poder poder mostrar la app al cliente en la próxima reunión   
+¿En qué voy a trabajar hoy? Haré pruebas con otros proyectos para aprender a subirlas a la plataforma  
+¿Qué problemas impiden	mi progreso?  Tengo problemas con la subida del proyecto   
