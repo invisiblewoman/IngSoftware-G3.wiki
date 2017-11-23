@@ -43,7 +43,7 @@ Charo
 ¿En qué voy a trabajar hoy? Haré pruebas con otros proyectos para aprender a subirlas a la plataforma  
 ¿Qué problemas impiden	mi progreso?  Tengo problemas con la subida del proyecto   
 
-** _22/11/2017_ **
+**_22/11/2017_**
 **ScrumMaster:Pedro**
 
 Pedro:  
