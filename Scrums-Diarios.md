@@ -14,6 +14,8 @@ Pedro:
 ¿Que hiciste ayer? Trabaje con la historia del Listado de preguntas.  
 ¿En qué voy a trabajar hoy? Trabajaré con la historia Nueva Pregunta.  
 ¿Qué problemas impiden	mi progreso? No se muestran correctamente las preguntas que están en la base de datos.  
+
+
    
 Martín:  
 ¿Que hiciste ayer? Tuve un progreso en las historias de registro, inicio  y cerrado de sesión.  
@@ -40,3 +42,21 @@ Charo
 ¿Que hiciste ayer?  Investigue sobre Heroku para poder poder mostrar la app al cliente en la próxima reunión   
 ¿En qué voy a trabajar hoy? Haré pruebas con otros proyectos para aprender a subirlas a la plataforma  
 ¿Qué problemas impiden	mi progreso?  Tengo problemas con la subida del proyecto   
+
+** _22/11/2017_ **
+**ScrumMaster:Pedro**
+
+Pedro:  
+¿Que hiciste ayer? Trabajé en crear facultad y etiquetas
+¿En qué voy a trabajar hoy? Intentaré terminar lo de crear facultades y etiquetas y lo de ver el listado por etiquetas o facultades
+¿Qué problemas impiden	mi progreso? No puedo lograr agregar facultades para seguir
+  
+Martín:   
+¿Que hiciste ayer? Hice un gran avance con la busqueda por clave y el editar pregunta
+¿En qué voy a trabajar hoy? Seguiré mejorando el editar pregunta
+¿Qué problemas impiden	mi progreso?  Tengo problemas con las gemas utilizo para lo ultimo
+  
+Charo  
+¿Que hiciste ayer?  Acomode y redacte las historias que faltaban  
+¿En qué voy a trabajar hoy? Ayudare con el editar pregunta
+¿Qué problemas impiden	mi progreso?  -
