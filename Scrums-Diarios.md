@@ -60,3 +60,22 @@ Charo
 ¿Que hiciste ayer?  Acomode y redacte las historias que faltaban  
 ¿En qué voy a trabajar hoy? Ayudare con el editar pregunta
 ¿Qué problemas impiden	mi progreso?  -
+
+
+**_24/11/2017_**
+**ScrumMaster:Pedro**
+
+Pedro:  
+¿Que hiciste ayer? Termine el crear etiquetas y facultad, ademas del seguir facultades. 
+¿En qué voy a trabajar hoy? Empece a hacer el votar y todo lo relacionado con el mismo.
+¿Qué problemas impiden	mi progreso? Por ahora sin ningún problema
+  
+Martín:   
+¿Que hiciste ayer? Hice lo de los saltos de linea de las preguntas
+¿En qué voy a trabajar hoy? Empece con el tema de los editar preguntas y planeo hacer todos los editar
+¿Qué problemas impiden	mi progreso? Por ahora no tengo ningún problema
+  
+Charo  
+¿Que hiciste ayer?  -  
+¿En qué voy a trabajar hoy? -
+¿Qué problemas impiden	mi progreso?  -
