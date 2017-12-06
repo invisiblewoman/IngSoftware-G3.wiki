@@ -79,3 +79,22 @@ Charo
 ¿Que hiciste ayer?  -  
 ¿En qué voy a trabajar hoy? -
 ¿Qué problemas impiden	mi progreso?  -
+
+Scrum Master = Martin
+
+**_06/12/2017_**
+
+Pedro:  
+¿Que hiciste ayer? Hicimos el Planning Poker.
+¿En qué voy a trabajar hoy? Voy a empezar con las hu sobre denuncias .
+¿Qué problemas impiden	mi progreso? 
+  
+Martín:   
+¿Que hiciste ayer? Hicimos el Planning Poker.
+¿En qué voy a trabajar hoy? Voy a empezar con las hu de eliminar pregunta/respuesta... y la hu de cambiar foto de perfil
+¿Qué problemas impiden	mi progreso?  Por ahora no tengo ningún impedimento.
+  
+Charo  
+¿Que hiciste ayer? Hicimos el Planning Poker.
+¿En qué voy a trabajar hoy? Voy a mejorar las distintas vistas
+¿Qué problemas impiden	mi progreso? Por ahora no tengo ningún impedimento.
