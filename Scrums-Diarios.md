@@ -80,7 +80,7 @@ Charo
 ¿En qué voy a trabajar hoy? -
 ¿Qué problemas impiden	mi progreso?  -
 
-**## Scrum Master = Martin**
+### **Scrum Master = Martin**
 
 **_06/12/2017_**
 
