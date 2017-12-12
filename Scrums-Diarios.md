@@ -87,8 +87,8 @@ Charo
 Pedro:  
 ¿Que hiciste ayer? Hicimos el Planning Poker.
 ¿En qué voy a trabajar hoy? Voy a empezar con las hu sobre denuncias .
-¿Qué problemas impiden	mi progreso? 
-  
+¿Qué problemas impiden	mi progreso? Por ahora no tengo ningún impedimento.
+
 Martín:   
 ¿Que hiciste ayer? Hicimos el Planning Poker.
 ¿En qué voy a trabajar hoy? Voy a empezar con las hu de eliminar pregunta/respuesta... y la hu de cambiar foto de perfil
@@ -97,4 +97,21 @@ Martín:
 Charo  
 ¿Que hiciste ayer? Hicimos el Planning Poker.
 ¿En qué voy a trabajar hoy? Voy a mejorar las distintas vistas
+¿Qué problemas impiden	mi progreso? Por ahora no tengo ningún impedimento.
+
+**_12/12/2017_**
+
+Pedro:  
+¿Que hiciste ayer? Termine con las denuncias.
+¿En qué voy a trabajar hoy? Voy a empezar con las preguntas mas visitadas .
+¿Qué problemas impiden	mi progreso? Por ahora no tengo ningún impedimento.
+  
+Martín:   
+¿Que hiciste ayer? Termine con algunos problemas de sprints anteriores
+¿En qué voy a trabajar hoy? Voy a terminar con las hu de eliminar pregunta/respuesta... y la hu de cambiar foto de perfil
+¿Qué problemas impiden	mi progreso?  Por ahora no tengo ningún impedimento.
+  
+Charo  
+¿Que hiciste ayer? Mejore algunas vistas.
+¿En qué voy a trabajar hoy? Voy a controlar que todo este bien, y anotar lo que falta hacer.
 ¿Qué problemas impiden	mi progreso? Por ahora no tengo ningún impedimento.
