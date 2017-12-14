@@ -115,3 +115,20 @@ Charo
 ¿Que hiciste ayer? Mejore algunas vistas.  
 ¿En qué voy a trabajar hoy? Voy a controlar que todo este bien, y anotar lo que falta hacer.  
 ¿Qué problemas impiden	mi progreso? Por ahora no tengo ningún impedimento.  
+
+**_14/12/2017_**
+
+Pedro:  
+¿Que hiciste ayer? Trabaje sobre las preguntas mas visitadas.    
+¿En qué voy a trabajar hoy? Terminar con las preguntas mas visitadas y retocar algunos detalles .    
+¿Qué problemas impiden	mi progreso? Por ahora no tengo ningún impedimento.  
+  
+Martín:   
+¿Que hiciste ayer? Mejore la vista question/show, termine con las hu sobre eliminar... y sobre  cambiar la foto de perfil.  
+¿En qué voy a trabajar hoy? Voy hacer la hu de contacto, recuperar contraseña y terminar de arreglar algunas vistas.    
+¿Qué problemas impiden	mi progreso?  Por ahora no tengo ningún impedimento.      
+  
+Charo  
+¿Que hiciste ayer? -  
+¿En qué voy a trabajar hoy? -  
+¿Qué problemas impiden	mi progreso? -  
