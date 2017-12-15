@@ -130,5 +130,5 @@ Martín:
   
 Charo  
 ¿Que hiciste ayer? -  
-¿En qué voy a trabajar hoy? -  
-¿Qué problemas impiden	mi progreso? -  
+¿En qué voy a trabajar hoy? Voy a testear la página para controlar que todo este bien.  
+¿Qué problemas impiden	mi progreso? Por ahora no tengo ningún impedimento.  
